@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoonSparc – Software & Data Engineering Solutions</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="container header-content">
+        <div class="logo">
+            <!-- Simple SVG logo -->
+            <!-- <svg width="32" height="32" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="40" fill="#ffcc31" />
+                <circle cx="65" cy="40" r="18" fill="#0b0f29" />
+            </svg> -->
+            <svg width="64" height="64" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <!-- Soft glow filter -->
+              <defs>
+                <filter id="moonGlow" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="4" result="blur"/>
+                  <feMerge>
+                    <feMergeNode in="blur"/>
+                    <feMergeNode in="SourceGraphic"/>
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <!-- Full Moon -->
+              <circle cx="50" cy="50" r="40" fill="#ffcc31" filter="url(#moonGlow)"/>
+
+              <!-- Moon surface highlights -->
+              <circle cx="60" cy="40" r="3" fill="white" opacity="0.7"/>
+              <circle cx="40" cy="60" r="2" fill="white" opacity="0.5"/>
+
+              <!-- Big sparkle star (top-right, larger) -->
+              <g id="sparkleBig" transform="translate(75,25)">
+                <polygon points="0,-8 1,-4 6,0 1,4 0,8 -1,4 -6,0 -1,-4" fill="white"/>
+              </g>
+
+              <!-- Small sparkle star (slightly above & right) -->
+              <g id="sparkleSmall" transform="translate(80,20)">
+                <polygon points="0,-3 0.5,-1.5 2.5,0 0.5,1.5 0,3 -0.5,1.5 -2.5,0 -0.5,-1.5" fill="white"/>
+              </g>
+
+              <!-- Optional subtle shadow for depth -->
+              <circle cx="50" cy="50" r="40" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="4"/>
+            </svg>
+
+
+            <span>MoonSparc</span>
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="data_engg.html">Data Engineering</a></li>
+                <li><a href="about.html">Company</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+
+        <!-- Dark Mode Toggle -->
+        <button id="darkToggle" class="dark-toggle">🌙</button>
+
+        <!-- Mobile Menu Icon -->
+        <div class="menu-icon" id="menuIcon">
+            ☰
+        </div>
+    </div>
+</header>
+
+<!-- Mobile Dropdown -->
+<div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="active">Home</a>
+    <a href="products.html">Products</a>
+    <a href="services.html">Services</a>
+    <a href="data_engg.html">Data Engineering</a>
+    <a href="about.html">Company</a>
+    <a href="careers.html">Careers</a>
+    <a href="blog.html">Blog</a>
+</div>
+
+<section class="hero fade-in">
+    <div class="particles" id="particles"></div>
+
+    <div class="hero-content">
+        <h1>We Build & Deliver Modern Software Solutions</h1>
+        <p>Engineering systems with the reliability and scale of moonlight—bright, consistent, and built to last.</p>
+        <a href="services.html" class="cta-btn">Explore Services</a>
+    </div>
+</section>
+
+
+
+<section id="contact" class="section gray-bg fade-in">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <p>Email: <a href="mailto:contact@moonsparc.com">contact@moonsparc.com</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 MoonSparc. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Careers – MoonSparc</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- HEADER COMPONENT -->
+<header>
+    <div class="container header-content">
+
+        <!-- Logo -->
+        <div class="logo" aria-label="MoonSparc Logo">
+            <!-- <svg width="32" height="32" viewBox="0 0 100 100" role="img" aria-label="Moon and spark logo">
+                <circle cx="50" cy="50" r="40" fill="#ffcc31" />
+                <circle cx="65" cy="40" r="18" fill="#0b0f29" />
+            </svg> -->
+                        <svg width="64" height="64" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <!-- Soft glow filter -->
+              <defs>
+                <filter id="moonGlow" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="4" result="blur"/>
+                  <feMerge>
+                    <feMergeNode in="blur"/>
+                    <feMergeNode in="SourceGraphic"/>
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <!-- Full Moon -->
+              <circle cx="50" cy="50" r="40" fill="#ffcc31" filter="url(#moonGlow)"/>
+
+              <!-- Moon surface highlights -->
+              <circle cx="60" cy="40" r="3" fill="white" opacity="0.7"/>
+              <circle cx="40" cy="60" r="2" fill="white" opacity="0.5"/>
+
+              <!-- Big sparkle star (top-right, larger) -->
+              <g id="sparkleBig" transform="translate(75,25)">
+                <polygon points="0,-8 1,-4 6,0 1,4 0,8 -1,4 -6,0 -1,-4" fill="white"/>
+              </g>
+
+              <!-- Small sparkle star (slightly above & right) -->
+              <g id="sparkleSmall" transform="translate(80,20)">
+                <polygon points="0,-3 0.5,-1.5 2.5,0 0.5,1.5 0,3 -0.5,1.5 -2.5,0 -0.5,-1.5" fill="white"/>
+              </g>
+
+              <!-- Optional subtle shadow for depth -->
+              <circle cx="50" cy="50" r="40" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="4"/>
+            </svg>
+
+            <span>MoonSparc</span>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="data_engg.html">Data Engineering</a></li>
+                <li><a href="about.html">Company</a></li>
+                <li><a href="careers.html" class="active">Careers</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+
+        <!-- Dark Mode Toggle -->
+        <button id="darkToggle" class="dark-toggle" aria-label="Toggle Dark Mode">
+            🌙
+        </button>
+
+        <!-- Mobile Menu Icon -->
+        <button class="menu-icon" id="menuIcon" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobileMenu">
+            ☰
+        </button>
+    </div>
+</header>
+
+<!-- Mobile Dropdown Menu -->
+<nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="services.html">Services</a>
+    <a href="data_engg.html">Data Engineering</a>
+    <a href="about.html">Company</a>
+    <a href="careers.html" class="active">Careers</a>
+    <a href="blog.html">Blog</a>
+</nav>
+
+<!-- CAREERS HERO -->
+<section class="hero fade-in" style="padding: 120px 0 100px;">
+    <div class="particles" id="particles"></div>
+
+    <div class="hero-content">
+        <h1>Careers at MoonSparc</h1>
+        <p>Join our team of innovators and engineers building scalable software that illuminates the future.</p>
+    </div>
+</section>
+
+<!-- CAREERS CONTENT SECTION -->
+<section class="section fade-in">
+    <div class="container">
+        <h2>Open Roles</h2>
+        <p>Explore current job openings and find the role that best matches your skills and passion.</p>
+
+        <h2>Culture & Values</h2>
+        <p>
+            At MoonSparc, we value curiosity, collaboration, and creativity. Our team thrives in an environment 
+            that encourages experimentation, learning, and continuous improvement.
+        </p>
+
+        <h2>Hiring Process</h2>
+        <p>
+            Our hiring process is designed to be transparent and fair. It typically includes an initial screening, 
+            technical interviews, and a cultural fit discussion to ensure mutual alignment.
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2025 MoonSparc. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

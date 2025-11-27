@@ -1,0 +1,47 @@
+<!-- HEADER COMPONENT -->
+<header>
+    <div class="container header-content">
+
+        <!-- Logo -->
+        <div class="logo" aria-label="MoonSparc Logo">
+            <svg width="32" height="32" viewBox="0 0 100 100" role="img" aria-label="Moon and spark logo">
+                <circle cx="50" cy="50" r="40" fill="#ffcc31" />
+                <circle cx="65" cy="40" r="18" fill="#0b0f29" />
+            </svg>
+            <span>MoonSparc</span>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="data_engg.html">Data Engineering</a></li>
+                <li><a href="about.html">Company</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+
+        <!-- Dark Mode Toggle -->
+        <button id="darkToggle" class="dark-toggle" aria-label="Toggle Dark Mode">
+            🌙
+        </button>
+
+        <!-- Mobile Menu Icon -->
+        <button class="menu-icon" id="menuIcon" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobileMenu">
+            ☰
+        </button>
+    </div>
+</header>
+
+<!-- Mobile Dropdown Menu -->
+<nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="index.html#about">About</a>
+    <a href="index.html#services">Services</a>
+    <a href="index.html#data">Data</a>
+    <a href="about.html">Company</a>
+    <a href="careers.html">Careers</a>
+    <a href="blog.html">Blog</a>
+</nav>

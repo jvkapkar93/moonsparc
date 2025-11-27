@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About – MoonSparc</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<!-- HEADER COMPONENT -->
+<header>
+    <div class="container header-content">
+
+        <!-- Logo -->
+        <div class="logo" aria-label="MoonSparc Logo">
+
+            <svg width="64" height="64" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <!-- Soft glow filter -->
+              <defs>
+                <filter id="moonGlow" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="4" result="blur"/>
+                  <feMerge>
+                    <feMergeNode in="blur"/>
+                    <feMergeNode in="SourceGraphic"/>
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <!-- Full Moon -->
+              <circle cx="50" cy="50" r="40" fill="#ffcc31" filter="url(#moonGlow)"/>
+
+              <!-- Moon surface highlights -->
+              <circle cx="60" cy="40" r="3" fill="white" opacity="0.7"/>
+              <circle cx="40" cy="60" r="2" fill="white" opacity="0.5"/>
+
+              <!-- Big sparkle star (top-right, larger) -->
+              <g id="sparkleBig" transform="translate(75,25)">
+                <polygon points="0,-8 1,-4 6,0 1,4 0,8 -1,4 -6,0 -1,-4" fill="white"/>
+              </g>
+
+              <!-- Small sparkle star (slightly above & right) -->
+              <g id="sparkleSmall" transform="translate(80,20)">
+                <polygon points="0,-3 0.5,-1.5 2.5,0 0.5,1.5 0,3 -0.5,1.5 -2.5,0 -0.5,-1.5" fill="white"/>
+              </g>
+
+              <!-- Optional subtle shadow for depth -->
+              <circle cx="50" cy="50" r="40" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="4"/>
+            </svg>
+
+            <span>MoonSparc</span>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="data_engg.html">Data Engineering</a></li>
+                <li><a href="about.html">Company</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+
+        <!-- Dark Mode Toggle -->
+        <button id="darkToggle" class="dark-toggle" aria-label="Toggle Dark Mode">
+            🌙
+        </button>
+
+        <!-- Mobile Menu Icon -->
+        <button class="menu-icon" id="menuIcon" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobileMenu">
+            ☰
+        </button>
+    </div>
+</header>
+
+<!-- Mobile Dropdown Menu -->
+<nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="index.html#about">Home</a>
+    <a href="products.html" class="active">Products</a>
+    <a href="services.html">Services</a>
+    <a href="data_engg.html">Data Engineering</a>
+    <a href="about.html">Company</a>
+    <a href="careers.html">Careers</a>
+    <a href="blog.html">Blog</a>
+</nav>
+
+
+<!-- PRODUCTS HERO -->
+<section class="hero fade-in" style="padding: 120px 0 100px;">
+    <div class="particles" id="particles"></div>
+
+    <div class="hero-content">
+        <h1>Smart Tools That Simplify Your Work</h1>
+        <p>
+            From seamless file-to-PDF conversion to automated document processing, 
+            MoonSparc products are designed to deliver accuracy, speed, and reliability — every time.
+        </p>
+    </div>
+</section>
+
+<!-- PRODUCTS CONTENT SECTION -->
+<section id="products" class="section gray-bg fade-in">
+    <div class="container">
+        <h2>Our Products</h2>
+
+        <div class="cards">
+
+            <!-- File → PDF Conversion -->
+            <div class="card slide-up">
+                <h3>File to PDF Converter</h3>
+                <p>
+                    Convert documents, images, and office files into high-quality PDFs with a single click.
+                </p>
+            </div>
+
+            <!-- Automated Document Processing -->
+            <div class="card slide-up">
+                <h3>Document Processing Engine</h3>
+                <p>
+                    Intelligent parsing, formatting, and structuring of files — built for automation workflows.
+                </p>
+            </div>
+
+            <!-- Bulk Conversion Platform -->
+            <div class="card slide-up">
+                <h3>Bulk Conversion Platform</h3>
+                <p>
+                    Process hundreds or thousands of files at once with fast, cloud-optimized batch pipelines.
+                </p>
+            </div>
+
+            <!-- PDF API -->
+            <div class="card slide-up">
+                <h3>PDF Automation API</h3>
+                <p>
+                    A developer-friendly API for converting, merging, compressing, and generating PDFs on demand.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2025 MoonSparc. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
